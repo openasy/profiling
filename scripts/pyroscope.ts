@@ -9,13 +9,13 @@ import { chmodSync, copyFileSync, existsSync, mkdirSync, mkdtempSync, readFileSy
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
-export const VERSION = "2.4.2";
+export const VERSION = "2.5.1";
 /** sha256 of each release archive, from the release's checksums.txt. Change with VERSION. */
 const SHA256: Record<string, string> = {
-  "linux-amd64": "454c2fb2de731f300c1c5da2d1cd1a9791eb4d1a040be056217e4d593d430c16",
-  "linux-arm64": "94db8b00da25025d96c0086d2bc1637cdd8cd8f4fb3e0ca50832a47965be75ed",
-  "darwin-amd64": "e64c2050addc13f3964b5f0981c57fd244bd2e5612c9f76422f8862c99b451b2",
-  "darwin-arm64": "8ae482327999180fea2e17c93300423eb3a509da90a0d42888ca506b39804ed8",
+  "linux-amd64": "65182f7e2caf15ffd7ed6f3493343957f3ba77215cc8b7d5ab0b08dea49c31e8",
+  "linux-arm64": "edf8735cefb595723ecc469477e7f0ede90e87e7b30f9de3b40e3d5f7c20387e",
+  "darwin-amd64": "4cd91c1e8d41deb4eac11bbd0624530adb876755f2927531c7cba42d60a72bc5",
+  "darwin-arm64": "670e08bc5ceaec5f4b75899bc43c08488924c4b35fbee12a03cbc463a6baf1a9",
 };
 
 const ARCH: Record<string, string> = { x64: "amd64", arm64: "arm64" };
