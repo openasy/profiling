@@ -92,6 +92,8 @@ are on http://localhost:8080, the API reference at http://localhost:8080/api/doc
 | `PORT` | `8080` | HTTP port |
 | `PROFILING_PUBLIC_URL` | `http://localhost:8080` | The address people open, with `https://` behind your TLS proxy |
 | `OPENASY_PRODUCTS` | | The install's OpenAsy products, for the product switcher |
+| `OPENASY_BACKUP_DIR` | `backups/` next to the database | Where the encrypted copies of the database go, one a day and one before each upgrade. Better on another disk; [how to restore one](https://github.com/openasy/auth#backups) |
+| `OPENASY_BACKUP_KEEP` | `7,4,12` | How many daily, weekly and monthly copies to keep, or `off` |
 | `PROFILING_INGEST_TOKEN` | | Lets Alloy and the SDKs push profiles and nothing else. An API token with the editor role works too |
 | `PROFILING_RETENTION_DAYS` | `14` | How long profiles and captures are kept |
 | `PROFILING_INGEST_MB_PER_SECOND` | `8` | Pushed profile data taken per second once unpacked, with bursts of four seconds' worth; above it pushes get 429 |
